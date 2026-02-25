@@ -29,20 +29,18 @@ The structure of api_key.txt is as follows:
 ]
 ```
 
-*Note, the parameters dictionary is deprecated and not currently required
-
 This JSON structure can be extended to cover different models and different model families.
 
 For model families with different API structures to the one employed by Ollama, a specific promting function needs to be made for that family of models.
 
 ## Basic use
 Instantiate LLM object
-`model = LLM(<model_family>: str, <model>: str)`
+`model = LLM(<model_family>: str, <model>: str, **params)`
 
 Prompt model
 ```
 response: str
-response = model.prompt(<message_list>: List, <response_struct>: pydantic.BaseModel, **params)
+response = model.prompt(<message_list>: List, <response_struct>: pydantic.BaseModel)
 ```
 
 Happy prompting

@@ -5,8 +5,8 @@ from pydantic import BaseModel
 class TestStructure(BaseModel):
     response: str
 
-#model = LLM('OpenAI', 'gpt-4o')
-model = LLM('Gemma', 'gemma3:1b')
+#model = LLM('OpenAI', 'gpt-4o', temperature=0.7)
+model = LLM('Gemma', 'gemma3:1b', temperature=0.7)
 
 prompt = [{"role": "user", "content": "how can I solve 8x + 7 = -23"}]
 
